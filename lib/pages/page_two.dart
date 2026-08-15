@@ -6,6 +6,11 @@ class PageTwo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
+    final arguments = ModalRoute.of(context)?.settings.arguments as Map<String, dynamic>?;
+    final cardNumber = arguments?['cardNumber'] as String?;
+    final cvv = arguments?['cvv'] as String?;
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('Page Two'),
@@ -18,9 +23,16 @@ class PageTwo extends StatelessWidget {
           ),
         ],
       ),
-      body: const Center(
-        child: Text('This is Page Two'),
-      ),
+      body: Padding(
+        padding: const EdgeInsets.all(12.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text('Card Number: $cardNumber'),
+            Text('CVV: $cvv'),
+          ],
+        ), // Column
+      ), // Padding
     );
   }
 }
