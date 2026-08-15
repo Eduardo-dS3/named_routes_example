@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:named_routes_example/utils/routes_config.dart';
 
 class PageTwo extends StatelessWidget {
   const PageTwo({super.key});
@@ -8,6 +9,14 @@ class PageTwo extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Page Two'),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.navigate_next),
+            onPressed: () {
+              Navigator.pushNamed(context, THIRD);
+            },
+          ),
+        ],
       ),
       body: const Center(
         child: Text('This is Page Two'),
