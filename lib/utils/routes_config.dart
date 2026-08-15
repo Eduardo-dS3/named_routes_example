@@ -10,7 +10,7 @@ enum RouteNames {
 }
 
 Map<String, Widget Function(BuildContext)> _routes = {
-  RouteNames.FIRST.name: (context) => const PageOne(),
+  RouteNames.FIRST.name: (context) => PageOne(),
   RouteNames.SECOND.name: (context) => const PageTwo(),
   RouteNames.THIRD.name: (context) => const PageThree(),
 };
