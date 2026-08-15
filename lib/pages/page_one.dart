@@ -13,7 +13,7 @@ class PageOne extends StatelessWidget {
           IconButton(
             icon: const Icon(Icons.navigate_next),
             onPressed: () {
-              Navigator.pushNamed(context, SECOND);
+              Navigator.pushNamed(context, RouteNames.SECOND.name);
             },
           ),
         ],

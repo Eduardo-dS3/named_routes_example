@@ -32,7 +32,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      initialRoute: FIRST,
+      initialRoute: RouteNames.FIRST.name,
       routes: routes,
     );
   }

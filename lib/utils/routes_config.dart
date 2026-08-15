@@ -1,16 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:named_routes_example/pages/page_one.dart';
-import 'package:named_routes_example/pages/page_two.dart';
 import 'package:named_routes_example/pages/page_three.dart';
+import 'package:named_routes_example/pages/page_two.dart';
 
-enum RoutesNames { FIRST, SECOND, THIRD }
+enum RouteNames {
+  FIRST,
+  SECOND,
+  THIRD,
+}
 
-const String FIRST = '/first';
-const String SECOND = '/second';
-const String THIRD = '/third';
-
-Map<String, Widget Function(BuildContext)> routes = {
-  FIRST: (context) => const PageOne(),
-  SECOND: (context) => const PageTwo(),
-  THIRD: (context) => const PageThree(),
+Map<String, Widget Function(BuildContext)> _routes = {
+  RouteNames.FIRST.name: (context) => const PageOne(),
+  RouteNames.SECOND.name: (context) => const PageTwo(),
+  RouteNames.THIRD.name: (context) => const PageThree(),
 };
+
+Map<String, Widget Function(BuildContext)> get routes => _routes;
